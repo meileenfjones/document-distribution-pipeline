@@ -91,7 +91,10 @@ List important files to know about and how they work together
 - used to send files to third party via sftp
 
 `pdf_tools.py`
-- contains functions to generate and fill pdfs, merge and send files via SFTP, and send emails with pdf attachments
+- contains functions to generate and fill pdfs and merge/send files via SFTP 
+
+`email_sending_tools.py`
+- contains functions to send emails with pdf attachments
 
 `document_distribution.py`
 - will query SQL database to generate and fill pdfs and send to TPAs via SFTP or email
